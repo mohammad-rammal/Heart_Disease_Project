@@ -24,7 +24,6 @@ See the file structure in the PDF/instruction. Main files included:
    ```bash
    streamlit run ui/app.py
    ```
-   Use ngrok if you want to publish locally (see deployment/ngrok_setup.txt).
 
 ## Notes
 - The notebooks contain fully-documented code for each step (preprocessing, PCA, feature selection, supervised & unsupervised learning, tuning).
